@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#word {
+  font-size: 26px;
+  letter-spacing: 8px;
+  margin: 15px 0;
+}
+
+#hint {
+  font-style: italic;
+  color: #555;
+}
+
+.keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.keyboard button {
+  padding: 10px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  min-width: 35px;
+  transition: 0.2s;
+}
+
+.keyboard button:hover {
+  transform: scale(1.15);
+  background: #007bff;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  background: green;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+canvas {
+  margin: 10px 0;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+}
+
+/* Responsive bolgoson baidal */
+@media (max-width: 500px) {
+  #word {
+    font-size: 20px;
+  }
+}
